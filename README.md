@@ -1,5 +1,5 @@
-# iqos-flash
-it turned out to be a glo and not an iqos
+# glo hyper + 
+it's a pinout diagram for anyone who's bored enough to flash Custom firmware onto their NICO_MAIN_MP6 non burn hester Board that was most likely in a glo hyper + Before I opened it 
 
 # pinout
 ![IQOS Pinout](pinoutiqos.jpg)
