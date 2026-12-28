@@ -1,5 +1,5 @@
 # iqos-flash
-in this post theres wiring diagram for IQOS non burn heater(s)
+it turned out to be a glo and not an iqos
 
 # pinout
 ![IQOS Pinout](pinoutiqos.jpg)
